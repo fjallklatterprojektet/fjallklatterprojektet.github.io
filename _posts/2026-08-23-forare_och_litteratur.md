@@ -3,7 +3,7 @@ layout: post
 title: Förare och litteratur
 author: Olle Eriksson
 date: 2026-08-23
-revised: 2026-10-24
+revised: 2026-10-25
 type: Bibliografi
 summary: Översikt över förare, litteratur och andra källor som berör svensk fjällklättring.
 ---
@@ -52,7 +52,7 @@ En annan typ av överblick ges i Karl-Johan Piehls *Sarek: Vandring, löpning oc
 
 Anton Leveins projekt [Isklättring i Sverige](https://iceclimbing.info/){: .external}[^isklattring_i_sverige] har samlat in ledbeskrivningar för ett antal turer i Sarek och Akka. Här finner man is- och vinterklättring sida vid sida med sommaralpinism.
 
-Redan 1922 publicerades Axel Hambergs *Sarekfjällen : Vägledning för färder i högfjällen mellan Lule älvs källarmar*,[^sarekfjallen] ([länk till inskannad version](http://www.axelhamberg.se/pdf/Hamberg_Sarekfjallen1922.pdf){: .external}) som trots att den är över 100 år gammal likväl är ett nöje att läsa. För klättraren som är ute efter moderna ledbeskrivningar finns här inte mycket att hämta, men mängder av färdvägar och bestigningar avhandlas här på ett både kompakt och fantasieggande sätt, och rikligt med annoterade fotografier förhöjer läsupplevelsen och ger en spännande inblick i hur fjällfärder i dessa trakter kunde gå till vid tiden kring förra sekelskiftet.
+Redan 1922 publicerades Axel Hambergs *Sarekfjällen : Vägledning för färder i högfjällen mellan Lule älvs källarmar*,[^sarekfjallen] ([länk till inskannad version](http://www.axelhamberg.se/pdf/Hamberg_Sarekfjallen1922.pdf){: .external}) som trots att den är över 100 år gammal likväl är ett nöje att läsa. För klättraren som är ute efter moderna ledbeskrivningar finns här inte mycket att hämta, men mängder av färdvägar och bestigningar avhandlas här på ett både kompakt och fantasieggande sätt, och rikligt med annoterade fotografier förhöjer läsupplevelsen och ger en spännande inblick i hur fjällfärder i dessa trakter kunde gå till vid tiden kring förra sekelskiftet. Några år senare (1927) publicerades H.N. Pallins *Kebnekaise: Färder och äventyr i Lappland*[^kebnekaise_farder_och_aventyr] som utförligt beskriver några färder och bestigningar i Sarek på ett målande och tidstypiskt sätt.
 
 För toppturer i Sarek på vintern är *Sarek vinterguide: Toppturer och turskidåkning i Sareks nationalpark*,[^sarek_vinterguide] skriven av Joel Karlberg, Petter Lämås och Josef Larsson, svårslagen. Här ligger fokus på utförsåkningen, men några toppturer av mer teknisk karaktär finns också med, däribland Saitaristjåkkå och Pierikpakte.
 
@@ -68,9 +68,11 @@ Jon Moln Teikes och Robin Anderssons *Klättring i Kebnekaise*[^klattring_i_kebn
 
 För en fin överblick över Kebnekaisefjällen rekommenderas Tore Abrahamssons *Detta är Kebnekaise*.[^detta_ar_kebnekaise] Lättöverskådliga kartor samt tydligt strukturerade listor över leder med datum för förstabestigningar, namn på förstabestigare samt kortfattade ledbrskrivningar och ibland även referenser till turskildringar, gör den till en mycket praktisk och användbar guide. Rikligt illustrerad med vackra och användbara bilder.
 
+Ytterliggare en källa är Anton Leveins projekt [Isklättring i Sverige](https://iceclimbing.info/){: .external},[^isklattring_i_sverige] som förutom isklättring även beskriver många andra alpina turer i området.
+
 Emmerich Rossipals *Kebnekajsefjällen: Bestigningsleder och vandringsturer jämte handledning i alpin teknik*[^kebnekajsefjallen] är betydligt äldre (från 1952) men fortfarande relevant, med detaljerade och tidstypiska ledbeskrivningar, rerferenser till turskildringar samt vackra och användara teckningar, kartor och diagram. Förutom klättringen i Kebnekaisemassivet täcker den fjällområdena i direkt anslutning norrut ändå upp till Påssustjåkka och Mårma. Föraren finns inskannad på Svenska Klätterförbundets hemsida under namnet *Kebförare: Beskrivningar av bestigningsleder i Kebnekaiseområdet, del 1* ([länk till inskannad version](https://www.klatterforbundet.se/app/uploads/2021/07/Kebnekaiseforare-del-1.pdf){: .external}). Där finner man även en komplettering av *Kebnekajsefjällen*, med leder klättrade efter 1952 (och t.o.m. 1986) som går under namnet *Kebförare: Beskrivningar av bestigningsleder i Kebnekaiseområdet, del 2*[^kebforare_del_2] ([länk här](https://www.klatterforbundet.se/app/uploads/2021/07/Kebnekaiseforare-del-2.pdf){: .external}).
 
-Ytterliggare en källa är Anton Leveins projekt [Isklättring i Sverige](https://iceclimbing.info/){: .external},[^isklattring_i_sverige] som förutom isklättring även beskriver många andra alpina turer i området.
+Redan 1927 publicerade H.N. Pallin *Kebnekaise: Färder och äventyr i Lappland*,[^kebnekaise_farder_och_aventyr] som innehåller flera detaljerade turskildringar från tidiga alpina äventyr i Kebnekaisefjällen, och som idag kanske mest är av historiskt intresse, men som ändå kan vara intressant läsning för klättrare som rör sig i dessa områden.
 
 För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100 toppar och fler än 220 utförsåk från Riksgränsen i norr till Helags i söder*[^toppturer_i_sverige] och den något äldre *Svenska Toppturer: Över 150 turer i de Svenska fjällen — från Städjan i söder till Riksgränsen i norr*[^svenska_toppturer] rekommenderas. Ingen av dessa guider innehåller dock några turer i området som skulle kunna karaktäriseras som klätterturer.
 
@@ -87,10 +89,14 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 
 * Ewa Hellström-Boström, *Svensk klättring: Pionjärerna*.[^svensk_klattring_pionjarerna]
 * Tore Abrahamsson. Axel Hamberg och Sarek.[^axel_hamberg_och_sarek]
+* H.N. Pallin, *Kebnekaise: Färder och äventyr i Lappland*.[^kebnekaise_farder_och_aventyr]
+* Charles Rabot, *Au Cap Nord*.[^au_cap_nord]
 
 ## Geologi och geografi
 
 * Gunnar Hoppe, *Fjällens terrängformer*.[^fjallens_terrangformer]
+* Per Holmlund, Anna Schytt, *Kebnekaises Glaciärer*.[^kebnekaises_glaciarer]
+* Svenska Fjällklubben. *Till fjälls 2024-2025: Fjällmiljö*.[^till_fjalls_fjallmiljo]
 
 ## Bibliografi
 
@@ -167,3 +173,11 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
     Finns i flera utgåvor. Finns även nyutgiven av Calazo i deras serie Fjällklassiker.
 
 [^fjallens_terrangformer]: Gunnar Hoppe, Ann-Cathrine Ulfstedt. (1983). *Fjällens terrängformer: En översikt av den svenska fjällkedjan på grundval av geomorfologisk kartering och naturvärdering*. Statens naturvårdsverk.
+
+[^kebnekaises_glaciarer]: Per Holmlund, Anna Schytt. (2020). *Kebnekaises glaciärer : från lilla istiden till dagens klimatuppvärmning*. Votum.
+
+[^till_fjalls_fjallmiljo]: Svenska Fjällklubben. (2025). *Till fjälls 2024-2025: Fjällmiljö*.
+
+[^kebnekaise_farder_och_aventyr]: H.N. Pallin. (1927). *Kebnekaise: Färder och äventyr i Lappland*. Albert Bonniers förlag.
+
+[^au_cap_nord]: Charles Rabot. (1898). *Au Cap Nord: Itinéraires en Norvège, Suède, Finlande*. Hachette et Cie.
