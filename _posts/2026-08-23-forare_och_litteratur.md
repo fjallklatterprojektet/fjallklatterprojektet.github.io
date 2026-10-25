@@ -27,18 +27,18 @@ För skidåkaren finns ett par toppturer i Dalarna beskrivna i  *Svenska Topptur
 ## Jämtland och Härjedalen
 
 * Klätterförare över Jämtland.[^klatterforare_over_jamtland] Finns delvis inskannad på [Östersunds Klätterklubbs hemsida](https://ostersundskk.se/klatterforare/){: .external}.
-* Anton Levein. Isklättring i Sverige.
-* Anette Andersson, Johan Ranbrandt, Martin Strömgren och Henrik Westling. Toppturer i Jämtland.[^toppturer_i_jamtland]
-* Anette Andersson, Johan Ranbrandt och Henrik Westling. Toppturer i Sverige.
-* Fredrik Hjelmstedt och Jonas Sundvall. Svenska Toppturer.
+* Anton Levein, *Isklättring i Sverige*.[^isklattring_i_sverige]
+* Anette Andersson, Johan Ranbrandt, Martin Strömgren och Henrik Westling. *Toppturer i Jämtland*.[^toppturer_i_jamtland]
+* Anette Andersson, Johan Ranbrandt och Henrik Westling. *Toppturer i Sverige*.[^toppturer_i_sverige]
+* Fredrik Hjelmstedt och Jonas Sundvall. *Svenska Toppturer*.[^svenska_toppturer]
 * *38 Turer i Sylan & Jämtlandsfjällen*.[^38_turer_i_sylan]
 
 ## Västerbotten
 
-* Anton Levein. Isklättring i Sverige.
+* Anton Levein, *Isklättring i Sverige*.[^isklattring_i_sverige]
 * Claes Grundsten, *På fjälltur Vindelfjällen*.[^pa_fjalltur_vindelfjallen]
-* Anette Andersson, Johan Ranbrandt och Henrik Westling. Toppturer i Sverige.
-* Fredrik Hjelmstedt och Jonas Sundvall. Svenska Toppturer.
+* Anette Andersson, Johan Ranbrandt och Henrik Westling. *Toppturer i Sverige*.[^toppturer_i_sverige]
+* Fredrik Hjelmstedt och Jonas Sundvall. *Svenska Toppturer*.[^svenska_toppturer]
 
 ## Norrbotten
 
@@ -51,6 +51,8 @@ För en överblick över området (inklusive Akka) är Tore Abrahamssons klassik
 En annan typ av överblick ges i Karl-Johan Piehls *Sarek: Vandring, löpning och klättring med lättviktspackning*[^sarek_vandring_lopning_och_klattring]. Klättringen får här stå tillbaka för vandringen och löpningen, men ett antal leder som innehåller moment av scrambling och klättring finns beskrivna i stor detalj, däribland klassiska utflykter som Pårtetraversen, Pierikpakte och diverse turer i Sarektjåkkåmassivet.
 
 Anton Leveins projekt [Isklättring i Sverige](https://iceclimbing.info/){: .external}[^isklattring_i_sverige] har samlat in ledbeskrivningar för ett antal turer i Sarek och Akka. Här finner man is- och vinterklättring sida vid sida med sommaralpinism.
+
+En modern guide som inte behandlar klättring, men som däremot beskriver ett stort antal bestigningar som är möjliga att genomföre med vandring och enklare scrambling, är Fredrik Neregårds *Fjällvandra i Sarek: De bästa färdvägarna i nationalparken med tips på vadställen, lägerplatser och toppturer*.[^fjallvandra_i_sarek]
 
 Redan 1922 publicerades Axel Hambergs *Sarekfjällen : Vägledning för färder i högfjällen mellan Lule älvs källarmar*,[^sarekfjallen] ([länk till inskannad version](http://www.axelhamberg.se/pdf/Hamberg_Sarekfjallen1922.pdf){: .external}) som trots att den är över 100 år gammal likväl är ett nöje att läsa. För klättraren som är ute efter moderna ledbeskrivningar finns här inte mycket att hämta, men mängder av färdvägar och bestigningar avhandlas här på ett både kompakt och fantasieggande sätt, och rikligt med annoterade fotografier förhöjer läsupplevelsen och ger en spännande inblick i hur fjällfärder i dessa trakter kunde gå till vid tiden kring förra sekelskiftet. Några år senare (1927) publicerades H.N. Pallins *Kebnekaise: Färder och äventyr i Lappland*[^kebnekaise_farder_och_aventyr] ([länk till inskannad version](https://digital.ub.umu.se/node/1045745){: .external}) som utförligt beskriver några färder och bestigningar i Sarek på ett målande och tidstypiskt sätt.
 
@@ -77,18 +79,20 @@ Redan 1927 publicerade H.N. Pallin *Kebnekaise: Färder och äventyr i Lappland*
 För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100 toppar och fler än 220 utförsåk från Riksgränsen i norr till Helags i söder*[^toppturer_i_sverige] och den något äldre *Svenska Toppturer: Över 150 turer i de Svenska fjällen — från Städjan i söder till Riksgränsen i norr*[^svenska_toppturer] rekommenderas. Ingen av dessa guider innehåller dock några turer i området som skulle kunna karaktäriseras som klätterturer.
 
 * Claes Grundsten, *På fjälltur Abisko Kebnekaise*.[^pa_fjalltur_abisko_kebnekaise]
+* Fredrik Neregård, *Kebnekaise: Vandringsguide & högalpin karta*.[^kebnekaise_vandringsguide]
 
 ### Övriga områden i Norrbottensfjällen
 
-* Rick McGregor. *Ice Climbing in lapland*[^ice_climbing_in_lapland].
-* Anton Levein. Isklättring i Sverige.
+* Rick McGregor, *Ice Climbing in lapland*.[^ice_climbing_in_lapland].
+* Fredrik Hansson, *Gaisenjarga: bouldering in the Subarctic*.[^gaisenjarga]
+* Anton Levein, *Isklättring i Sverige*.[^isklattring_i_sverige]
 * Claes Grundsten, *På fjälltur Padjelanta Sulitelma*.[^pa_fjalltur_padjelanta_sulitelma]
 * Claes Grundsten, *På fjälltur Arjeplogsfjällen*.[^pa_fjalltur_arjeplogsfjallen]
 
 ## Historik
 
 * Ewa Hellström-Boström, *Svensk klättring: Pionjärerna*.[^svensk_klattring_pionjarerna]
-* Tore Abrahamsson. Axel Hamberg och Sarek.[^axel_hamberg_och_sarek]
+* Tore Abrahamsson, *Axel Hamberg och Sarek*.[^axel_hamberg_och_sarek]
 * H.N. Pallin, *Kebnekaise: Färder och äventyr i Lappland*.[^kebnekaise_farder_och_aventyr]
 * Charles Rabot, *Au Cap Nord*.[^au_cap_nord]
 
@@ -97,6 +101,14 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 * Gunnar Hoppe, *Fjällens terrängformer*.[^fjallens_terrangformer]
 * Per Holmlund, Anna Schytt, *Kebnekaises Glaciärer*.[^kebnekaises_glaciarer]
 * Svenska Fjällklubben. *Till fjälls 2024-2025: Fjällmiljö*.[^till_fjalls_fjallmiljo]
+
+## Kartor
+
+* Calazos högalpina fjällkartor över Sylarna,[^hogalpin_karta_sylarna] Kebnekaise,[^hogalpin_karta_kebnekaise] Akka,[^hogalpin_karta_ahkka] Äpar,[^hogalpin_karta_ahpar] Pårte.[^hogalpin_karta_parte]
+* [https://minkarta.lantmateriet.se/](https://minkarta.lantmateriet.se/){:. external}.
+* [https://ut.no/kart](https://ut.no/kart){:. external}.
+* Axel Hambers *Kartskiss öfver Sarjektrakten och dess jöklar* över Sarektjåkkå från 1896.[^kartskiss_ofver_sarjektrakten]
+* Axel Hambergs *Karta över ortnamnen i Sarekfjälltrakten* från 1922.[^sarekfjallen]
 
 ## Bibliografi
 
@@ -116,7 +128,7 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 
 [^sarekfjallen]: Axel Hamberg. (1922). *Sarekfjällen : Vägledning för färder i högfjällen mellan Lule älvs källarmar*. Wahlström & Widstrand.
 
-    Även kallad "Hambergs lilla röda". Finns inskannad här: [http://www.axelhamberg.se/pdf/Hamberg_Sarekfjallen1922.pdf](http://www.axelhamberg.se/pdf/Hamberg_Sarekfjallen1922.pdf){: .external}.
+    Även kallad "Hambergs lilla röda". Finns inskannad på www.axelhamberg.se ([länk här](http://www.axelhamberg.se/pdf/Hamberg_Sarekfjallen1922.pdf){: .external}) samt på Projekt Runeberg ([länk här](https://runeberg.org/sarek/){: .external}). Som en bilaga till boken medföljer också Hambergs berömda karta över Sarek. Denna karta finns inskannad och tillgänglig på Alvin ([länk här](https://www.alvin-portal.org/alvin/imageViewer.jsf?dsId=ATTACHMENT-0001&pid=alvin-record%3A251011){: .external}).
 
 [^sarek_vinterguide]: Joel Karlberg, Petter Lämås, Josef Larsson. (2010). *Sarek vinterguide: Toppturer och turskidåkning i Sareks nationalpark*. Calazo.
 
@@ -174,6 +186,8 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 
 [^fjallens_terrangformer]: Gunnar Hoppe, Ann-Cathrine Ulfstedt. (1983). *Fjällens terrängformer: En översikt av den svenska fjällkedjan på grundval av geomorfologisk kartering och naturvärdering*. Statens naturvårdsverk.
 
+    Finns innskannad och tillgänglig som pdf på Naturvårdsverkets hemsida ([länk här](https://naturvardsverket.diva-portal.org/smash/get/diva2:1751826/FULLTEXT01.pdf){: .external}).
+
 [^kebnekaises_glaciarer]: Per Holmlund, Anna Schytt. (2020). *Kebnekaises glaciärer : från lilla istiden till dagens klimatuppvärmning*. Votum.
 
 [^till_fjalls_fjallmiljo]: Svenska Fjällklubben. (2025). *Till fjälls 2024-2025: Fjällmiljö*.
@@ -185,3 +199,23 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 [^au_cap_nord]: Charles Rabot. (1898). *Au Cap Nord: Itinéraires en Norvège, Suède, Finlande*. Hachette et Cie.
 
     Finns tillgänglig online på Google Books ([länk här](https://books.google.tt/books?id=0YQXAAAAYAAJ){: .external}). Även Nasjonalbiblioteket har en inskannad version ([länk här](https://www.nb.no/items/URN:NBN:no-nb_digibok_2015102808135){: .external}) som dock kan vara geoblockerad och endast tillgänglig för norska IP-adresser.
+
+[^gaisenjarga]: Fredrik Hansson. (2014). *Gaisenjarga: Bouldering in the Subarctic*. Vulkan.
+
+[^kebnekaise_vandringsguide]: Fredrik Neregård. (2024). *Kebnekaise: Vandringsguide & högalpin karta*. Calazo.
+
+[^fjallvandra_i_sarek]: Fredrik Neregård. (2025). *Fjällvandra i Sarek: De bästa färdvägarna i nationalparken med tips på vadställen, lägerplatser och toppturer*. Calazo.
+
+[^hogalpin_karta_sylarna]: Calazo. (2019). *Högalpin Karta Sylarna 1:20 000*.
+
+[^hogalpin_karta_kebnekaise]: Calazo. (2025). *Högalpin Karta Kebnekaise 1:15 000*.
+
+[^hogalpin_karta_ahkka]: Calazo. (2025). *Högalpin karta Áhkká & Sarektjåkkå 1:25 000*.
+
+[^hogalpin_karta_ahpar]: Calazo. (2020). *Högalpin karta Ähpar & Rapadalen 1:25 000*.
+
+[^hogalpin_karta_parte]: Calazo. (2020). *Högalpin karta Pårte & Njoatsosvágge 1:25 000*.
+
+[^kartskiss_ofver_sarjektrakten]: Axel Hamberg. (1896). *Kartskiss öfver Sarjektrakten och dess jöklar* [Karta]. I *Svenska Turistföreningens årsskrift 1896* (s. 152–192). Svenska Turistföreningen.
+
+    Kartan finns inskannad och tillgänglig på Alvin ([länk här](https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record%3A251010){: .external}).
