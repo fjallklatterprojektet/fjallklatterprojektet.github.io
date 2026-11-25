@@ -3,7 +3,7 @@ layout: post
 title: Förare och litteratur
 author: Olle Eriksson
 date: 2026-08-23
-revised: 2026-10-25
+revised: 2026-11-25
 type: Bibliografi
 summary: Översikt över förare, litteratur och andra källor som berör svensk fjällklättring.
 ---
@@ -80,6 +80,7 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 
 * Claes Grundsten, *På fjälltur Abisko Kebnekaise*.[^pa_fjalltur_abisko_kebnekaise]
 * Fredrik Neregård, *Kebnekaise: Vandringsguide & högalpin karta*.[^kebnekaise_vandringsguide]
+* Nils Fröling, Gösta Lundquist och Ingegerd Rydelius, *Fjällturer i norra Lappland*.[^fjallturer_i_norra_lappland]
 
 ### Övriga områden i Norrbottensfjällen
 
@@ -110,6 +111,12 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 * Axel Hambers *Kartskiss öfver Sarjektrakten och dess jöklar* över Sarektjåkkå från 1896.[^kartskiss_ofver_sarjektrakten]
 * Axel Hambergs *Karta över ortnamnen i Sarekfjälltrakten* från 1922.[^sarekfjallen]
 
+## Olyckor
+
+* Slutrapport SHK 2024:01 Lavinolycka på berget Kebnekaise där en soldat förolyckades den 21 februari 2023 https://shk.se/download/18.2d6f089b18faca29dc81db5a/1706712836746/SHK%202024_01%20Slutrapport.pdf.
+* Firning från pitong låg bakom dödsolyckan i Sarek förra året https://www.klatterforbundet.se/2022/01/12/firning-fran-pitong-lag-bakom-dodsolyckan-i-sarek-forra-aret/.
+* ...
+
 ## Bibliografi
 
 [^klatterforare_norra_dalarna]: Jörgen Lundgren. (2003). *Klätterförare över norra Dalarna*.
@@ -120,7 +127,7 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 
 [^38_turer_i_sylan]: Asgeir Våg, Erik Stabell, Roar Nålsund, Per Christiansen, Jonny Remmereit. (2019). *38 turer i Sylan & Jämtlandsfjällen*. Trondhjems Turistforening.
 
-[^detta_ar_sarek]: Tore Abrahamsson. (1973). *Detta är Sarek* (1 uppl.). Rabén & Sjögren.
+[^detta_ar_sarek]: Tore Abrahamsson. (1973). *Detta är Sarek* (1:a uppl.). Rabén & Sjögren.
 
     Finns även i en andra (1982) och tredje (1993) upplaga, som är reviderade och kompletterade med nytillkommen information om bl.a. förstabestigningar.
 
@@ -203,6 +210,10 @@ För toppturer på skidor i Kebnekaise kan både *Toppturer i Sverige: Över 100
 [^gaisenjarga]: Fredrik Hansson. (2014). *Gaisenjarga: Bouldering in the Subarctic*. Vulkan.
 
 [^kebnekaise_vandringsguide]: Fredrik Neregård. (2024). *Kebnekaise: Vandringsguide & högalpin karta*. Calazo.
+
+[^fjallturer_i_norra_lappland]: Nils Fröling., Gösta Lundquist, Ingegerd Rydelius (Red.). (1954). *Fjällturer i norra Lappland* (2:a rev. uppl.; Emmerich Rossipal, Inga Lundquist, Rev.). Svenska Turistföreningen.
+
+    Den 2:a reviderade upplagan skiljer sig från de tidigare upplagorna (1946 och 1948) främst genom att texten uppdaterats för att spegla ändrade förhållanden vad gäller stugor, båtleder m.m., men för en samtida läsaren är denna information förstås hur som helst föråldrad.
 
 [^fjallvandra_i_sarek]: Fredrik Neregård. (2025). *Fjällvandra i Sarek: De bästa färdvägarna i nationalparken med tips på vadställen, lägerplatser och toppturer*. Calazo.
 
